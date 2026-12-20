@@ -1,0 +1,18 @@
+{
+ "quick": false,
+ "B_BOOT": 200,
+ "B_LOPO": 200,
+ "B_PERM": 200,
+ "REPS_POINT": 300,
+ "REPS_BOOT": 30,
+ "REPS_LOPO": 400,
+ "REPS_SM": 400,
+ "MC1": 150,
+ "K_CF": 5,
+ "SEED": 20261005,
+ "NPROC": 40,
+ "numpy": "1.26.3",
+ "pandas": "2.1.4",
+ "python": "3.11.10",
+ "seconds": 3496.8363513946533
+}

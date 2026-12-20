@@ -1,0 +1,29 @@
+{
+ "RS": {
+  "T0": 150,
+  "T1": 150,
+  "T2": 75,
+  "T3": 75,
+  "T4": 75,
+  "T5": 75
+ },
+ "MC1": 100,
+ "REPS_DM": 30,
+ "REPS_TRUTH": 1000,
+ "K_CF": 5,
+ "DELTA": -0.5,
+ "shifts": {
+  "Coop. clustering": 0.787435537121916,
+  "Encourag. planner": 0.22124731268782466,
+  "GraphNet planner": 1.022763374080581,
+  "Max. connectivity": -0.3525340739139547,
+  "Neutral planner": -0.08288439693099325,
+  "Static network": 0.6565426464798784,
+  "Random rec.": 0.0
+ },
+ "NPROC": 60,
+ "select": "({0, 1}, 3)",
+ "numpy": "1.26.3",
+ "python": "3.11.10",
+ "seconds": 3612.271632194519
+}

@@ -1,0 +1,7 @@
+# Tested with Python 3.11
+# Simulation pipeline reference versions: numpy==1.26.3, scipy==1.15.3, pandas==2.1.4
+# Aggregation and figure generation also verified on: numpy==2.4.6, scipy==1.17.1, pandas==3.1.2, matplotlib==3.11.2
+numpy>=1.26
+scipy>=1.15
+pandas>=2.1
+matplotlib>=3.8

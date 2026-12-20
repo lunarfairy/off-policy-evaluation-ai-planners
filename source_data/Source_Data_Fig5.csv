@@ -1,0 +1,170 @@
+﻿figure,panel,panel_title,subplot,x_axis,y_axis,element,series,x,y,x_category,y_category,value,style,marker_area
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,0.0,0.0,,,0.6183692528735633,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,1.0,0.0,,,0.5954573754789272,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,2.0,0.0,,,0.5791427203065134,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,3.0,0.0,,,0.5660751915708813,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,4.0,0.0,,,0.5555723180076628,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,0.0,1.0,,,0.6643414750957854,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,1.0,1.0,,,0.6461661877394635,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,2.0,1.0,,,0.6269372605363984,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,3.0,1.0,,,0.6106681034482758,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,4.0,1.0,,,0.5993989463601532,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,0.0,2.0,,,0.6868558429118774,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,1.0,2.0,,,0.6779956896551724,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,2.0,2.0,,,0.6602394636015325,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,3.0,2.0,,,0.6448874521072797,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,4.0,2.0,,,0.6325,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,0.0,3.0,,,0.6954310344827587,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,1.0,3.0,,,0.7024233716475096,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,2.0,3.0,,,0.6853280651340996,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,3.0,3.0,,,0.6694133141762452,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,4.0,3.0,,,0.6578591954022989,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,0.0,4.0,,,0.6924952107279694,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,1.0,4.0,,,0.7192385057471264,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,2.0,4.0,,,0.7030340038314177,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,3.0,4.0,,,0.6900862068965518,,
+Fig. 5,a,C–D policy landscape,,P(recommend adding a C–D tie),P(recommend cutting a C–D tie),heatmap cell,cell value,4.0,4.0,,,0.6756058429118774,,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.007884937739463605,0.18,,Exclusion,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.01926125478927203,0.18,,Exclusion,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.011722940613026853,0.0,,Exclusion,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.015390325670498068,0.0,,Exclusion,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.027136613984674287,1.18,,Switch at s = 12,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.05256465517241378,1.18,,Switch at s = 12,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.02025143678160914,1.0,,Switch at s = 12,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.04312799329501906,1.0,,Switch at s = 12,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.008512931034482687,2.18,,Switch at s = 8,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.028880507662835182,2.18,,Switch at s = 8,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.013400383141762454,2.0,,Switch at s = 8,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.0344863505747126,2.0,,Switch at s = 8,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.021071000957854365,3.18,,C–D add .25 / cut 1,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.03435584291187747,3.18,,C–D add .25 / cut 1,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.02205280172413788,3.0,,C–D add .25 / cut 1,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,0.035835129310344827,3.0,,C–D add .25 / cut 1,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.027181513409961732,4.18,,Probation (m = 1),,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.008327346743295095,4.18,,Probation (m = 1),,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.04119133141762454,4.0,,Probation (m = 1),,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.018091475095785337,4.0,,Probation (m = 1),,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.12623204022988507,5.18,,Conciliation,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.09766822318007666,5.18,,Conciliation,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.1531716954022988,5.0,,Conciliation,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.11732399425287347,5.0,,Conciliation,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.05012152777777773,6.18,,"Encouragement, ≤20 recs",,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.028269276819923313,6.18,,"Encouragement, ≤20 recs",,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.07572018678160924,6.0,,"Encouragement, ≤20 recs",,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.04515265804597694,6.0,,"Encouragement, ≤20 recs",,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.09088302203065132,7.18,,"Encouragement, ≤10 recs",,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.05732399425287361,7.18,,"Encouragement, ≤10 recs",,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.14678939176245206,7.0,,"Encouragement, ≤10 recs",,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.08852670019157083,7.0,,"Encouragement, ≤10 recs",,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.28344707854406126,8.18,,Neutral,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.2039942528735632,8.18,,Neutral,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.2404891044061303,8.0,,Neutral,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.17284243295019155,8.0,,Neutral,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.13000658524904213,9.18,,Static,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.05030531609195404,9.18,,Static,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.3239756944444444,9.0,,Static,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.18993953544061296,9.0,,Static,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.4686607998084291,10.18,,Max. connectivity,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.36262212643678154,10.18,,Max. connectivity,,#6baed6 - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.509055316091954,10.0,,Max. connectivity,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,line/marker,,-0.4019821599616858,10.0,,Max. connectivity,,#08519c - None,
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,0.00399664750957851,0.18,,Exclusion,,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,0.0011254789272030497,0.0,,Exclusion,,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.028867337164750984,-0.18,,Exclusion,,#9a9a9a,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,0.03950191570881223,1.18,,Switch at s = 12,,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,0.03152777777777782,1.0,,Switch at s = 12,,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.002667624521072831,0.8200000000000001,,Switch at s = 12,,#9a9a9a,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,0.018500957854406086,2.18,,Switch at s = 8,,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,0.02425287356321837,2.0,,Switch at s = 8,,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.009288793103448323,1.82,,Switch at s = 8,,#9a9a9a,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,0.027272509578544102,3.18,,C–D add .25 / cut 1,,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,0.028565613026819925,3.0,,C–D add .25 / cut 1,,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.0011733716475096356,2.82,,C–D add .25 / cut 1,,#9a9a9a,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.01825191570881224,4.18,,Probation (m = 1),,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.028364463601532552,4.0,,Probation (m = 1),,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.003278256704980831,3.82,,Probation (m = 1),,#9a9a9a,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.11211446360153254,5.18,,Conciliation,,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.1351939655172414,5.0,,Conciliation,,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,0.001582854406130263,4.82,,Conciliation,,#9a9a9a,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.03911637931034484,6.18,,"Encouragement, ≤20 recs",,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.06085009578544065,6.0,,"Encouragement, ≤20 recs",,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.04006704980842912,5.82,,"Encouragement, ≤20 recs",,#9a9a9a,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.07505268199233717,7.18,,"Encouragement, ≤10 recs",,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.11794061302681991,7.0,,"Encouragement, ≤10 recs",,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.08744252873563219,6.82,,"Encouragement, ≤10 recs",,#9a9a9a,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.24541906130268198,8.18,,Neutral,,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.20320162835249045,8.0,,Neutral,,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.1265397509578544,7.82,,Neutral,,#9a9a9a,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.09078065134099611,9.18,,Static,,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.24985153256704984,9.0,,Static,,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.24524185823754796,8.82,,Static,,#9a9a9a,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.4201604406130268,10.18,,Max. connectivity,,#6baed6,7.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.452911877394636,10.0,,Max. connectivity,,#08519c,10.0
+Fig. 5,b,Candidate planners vs encouragement,,Δ final cooperation vs encouragement,,scatter,,-0.2026939655172414,9.82,,Max. connectivity,,#9a9a9a,10.0
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,0.0,0.7559075670498084,,,,#9a9a9a -- o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,2.0,0.7646479885057471,,,,#9a9a9a -- o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,4.0,0.7667816091954023,,,,#9a9a9a -- o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,6.0,0.7703831417624522,,,,#9a9a9a -- o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,8.0,0.7754861111111111,,,,#9a9a9a -- o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,10.0,0.7797820881226054,,,,#9a9a9a -- o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,12.0,0.7821072796934866,,,,#9a9a9a -- o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,13.0,0.7834841954022989,,,,#9a9a9a -- o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,14.0,0.7863577586206897,,,,#9a9a9a -- o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,0.0,0.6874664750957854,,,,#6baed6 - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,2.0,0.6978544061302682,,,,#6baed6 - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,4.0,0.6972772988505748,,,,#6baed6 - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,6.0,0.6998539272030652,,,,#6baed6 - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,8.0,0.701970785440613,,,,#6baed6 - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,10.0,0.7063002873563219,,,,#6baed6 - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,12.0,0.7229717432950191,,,,#6baed6 - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,13.0,0.6632950191570881,,,,#6baed6 - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,14.0,0.5713553639846743,,,,#6baed6 - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,0.0,0.6917983716475096,,,,#08519c - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,2.0,0.7106800766283525,,,,#08519c - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,4.0,0.7110464559386973,,,,#08519c - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,6.0,0.7122629310344828,,,,#08519c - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,8.0,0.7149257662835249,,,,#08519c - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,10.0,0.7158788314176245,,,,#08519c - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,12.0,0.7222006704980843,,,,#08519c - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,13.0,0.7121431992337165,,,,#08519c - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,line/marker,,14.0,0.5554789272030651,,,,#08519c - o,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,0.0,0.7124850335249042,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,0.0,0.6617313218390805,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,2.0,0.6702927442528736,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,4.0,0.672080938697318,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,6.0,0.6743881704980843,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,8.0,0.6763613505747126,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,10.0,0.6779549808429118,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,12.0,0.6954693486590039,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,13.0,0.6323072318007663,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,14.0,0.5307369492337165,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,14.0,0.6045905172413794,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,14.0,0.6045905172413794,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,13.0,0.6968809865900384,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,12.0,0.7486871408045978,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,10.0,0.7338044779693487,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,8.0,0.7298425526819924,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,6.0,0.7276610392720306,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,4.0,0.7228280651340997,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,2.0,0.7246437978927204,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,0.0,0.7124850335249042,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,0.0,0.719407327586207,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,0.0,0.6732040229885058,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,2.0,0.6887619731800766,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,4.0,0.6908554837164751,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,6.0,0.6904914990421456,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,8.0,0.6932866379310345,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,10.0,0.6948317768199234,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,12.0,0.6993917624521073,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,13.0,0.6838511733716476,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,14.0,0.521907327586207,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,14.0,0.5954747365900382,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,14.0,0.5954747365900382,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,13.0,0.7423335727969349,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,12.0,0.7552771791187739,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,10.0,0.7486554118773946,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,8.0,0.7445994971264368,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,6.0,0.7428490181992338,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,4.0,0.7431902538314176,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,2.0,0.7423605124521073,,,,,
+Fig. 5,c,"Conciliate, then exclude",,Last conciliating round s,Final cooperation,band vertex (outline of shaded interval),,0.0,0.719407327586207,,,,,
