@@ -15,5 +15,5 @@ and check the SHA-256 checksums below before running the pipelines. The raw data
 
 `ope_core.load_panel('osf')` reads the `*_cooperation_data.csv` and `*_graph_struct_data.csv` files of the baseline
 (static, random, cooperative clustering), evaluation (GraphNet) and validation (encouragement, neutral, maximum
-connectivity) studies. The released files label 13 neutral and 12 maximum-connectivity groups; Supplementary Note 4
+connectivity) studies. The released files label 13 neutral and 12 maximum-connectivity groups; Supplementary Note 1
 reports the behavioural fingerprints that confirm these labels.

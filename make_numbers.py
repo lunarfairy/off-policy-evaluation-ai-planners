@@ -35,7 +35,7 @@ N['audit']['propensity'] = {k: {kk: v[kk] for kk in ['cells', 'rms_z', 'rms_z_al
                                                      'deterministic_cells_violated', 'discordant_records']}
                             for k, v in au['propensity_audit'].items()}
 fp = pd.DataFrame(au['label_fingerprints'])
-N['audit']['fingerprints'] = fp.groupby('cond').agg(add_min=('add_rate', 'min'), add_max=('add_rate', 'max'), cut_min=('cut_rate', 'min'), cut_max=('cut_rate', 'max'), n=('group', 'size')).round(4).to_dict('index')
+N['audit']['fingerprints'] = fp.groupby('cond').agg(add_min=('add_rate', 'min'), add_max=('add_rate', 'max'), cut_min=('cut_rate', 'min'), cut_max=('cut_rate', 'max'), n=('group', 'size')).to_dict('index')
 
 # ------------------------------------------------------------------ invariance + permutation
 perm = pd.DataFrame(J('perm.json'))
@@ -101,7 +101,7 @@ N['lopo']['rho_M1_ci'] = np.percentile([spearmanr(M1d[:, b], O[:, b]).correlatio
 N['lopo']['rho_M2_exactP'] = float(np.mean([spearmanr(p, LT.obs).correlation >= N['lopo']['M2']['rho'] - 1e-12
                                            for p in itertools.permutations(LT.M2.values)]))
 N['lopo']['B'] = int(O.shape[1])
-N['lopo']['rows'] = LT.drop(columns=[c for c in LT if 'traj' in c or c.endswith('_tlo') or c.endswith('_thi')]).round(4).to_dict('records')
+N['lopo']['rows'] = LT.drop(columns=[c for c in LT if 'traj' in c or c.endswith('_tlo') or c.endswith('_thi')]).to_dict('records')
 
 # ------------------------------------------------------------------ planner values
 pt = J('planner_values_point.json'); boot = J('planner_values_boot.json')
@@ -235,7 +235,7 @@ K = A[(A.model == 'M2') & (A.fit == 'crossfit') & A.target.isin(key)].copy()
 K['lo'] = K.DR_diff - K.tcrit * K.DR_diff_se2; K['hi'] = K.DR_diff + K.tcrit * K.DR_diff_se2
 K['reliable'] = [bool(cls.reliable.get((a, b), False)) for a, b in zip(K.logging, K.target)]
 N['key_effects'] = K[['logging', 'propensity', 'target', 'support_violation', 'DR_diff', 'DR_diff_se2', 'lo', 'hi', 'DM_diff', 'ESS_frac',
-                      'ess_games', 'G', 'reliable']].round(5).to_dict('records')
+                      'ess_games', 'G', 'reliable']].to_dict('records')
 A.to_csv(f'{TAB}/onestep_all.csv', index=False)
 
 # ------------------------------------------------------------------ whole-game diagnostics
@@ -263,7 +263,7 @@ N['grad'] = dict(se_range=[float(g.grad_score_se.min()), float(g.grad_score_se.m
                               float((g.grad_score_se / g['grad_DM_lam0.1'].abs()).max())],
                  X2=float((zz ** 2).sum()), p=float(chi2.sf((zz ** 2).sum(), len(zz))), n_sign_disagree=int((np.sign(g.grad_score) != np.sign(g['grad_DM_lam0.1'])).sum()),
                  max_secant_gap=float((g['grad_DM_lam0.1'] - g['grad_DM_lam0.02']).abs().max()),
-                 rows=g[['target', 'grad_score', 'grad_score_se', 'grad_DM_lam0.1', 'grad_DM_lam0.02']].round(3).to_dict('records'))
+                 rows=g[['target', 'grad_score', 'grad_score_se', 'grad_DM_lam0.1', 'grad_DM_lam0.02']].to_dict('records'))
 f.to_csv(f'{TAB}/wholegame_diagnostics.csv', index=False)
 
 # ------------------------------------------------------------------ logging designs
@@ -280,6 +280,6 @@ for d in des:
                      **{f'ess_{k}': v for k, v in cells.items()},
                      **{f'whole_{k}': v['ess_frac'] for k, v in d['whole'].items()}))
 DS = pd.DataFrame(rows); DS.to_csv(f'{TAB}/logging_designs.csv', index=False)
-N['design'] = DS.round(8).to_dict('records')
+N['design'] = DS.to_dict('records')
 json.dump(N, open(OUT, 'w'), indent=1, default=float)
 print('wrote', OUT, len(json.dumps(N, default=float)))

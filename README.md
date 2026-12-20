@@ -37,6 +37,8 @@ Run all commands from the repository root with `PYTHONPATH=.` and `OMP_NUM_THREA
 ### 1. From stored `derived_results/` (fast, ~15 seconds)
 
 ```bash
+mkdir -p out
+
 # Two-round second-moment counterexample (no raw OSF data required)
 PYTHONPATH=. python toy_second_moment.py > out/toy.json
 
