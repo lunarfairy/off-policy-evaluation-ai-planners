@@ -305,7 +305,7 @@ def fig4(R, panel_letter):
     gs = gso[1].subgridspec(2, 4, wspace=0.12, hspace=0.42)
     ax = fig.add_subplot(gso[0])
     off = {'McKee': -0.012, 'M1': 0, 'M2': 0.012}
-    for m, col, lab in [('McKee', C_MCKEE, 'Published bot model'), ('M1', C_M1, 'M1'), ('M2', C_M2, 'M2')]:
+    for m, col, lab in [('McKee', C_MCKEE, 'Bot model'), ('M1', C_M1, 'M1'), ('M2', C_M2, 'M2')]:
         mae = np.abs(L[m] - L.obs).mean()
         ax.scatter(L.obs + off[m], L[m], s=16 if m == 'M2' else 11, color=col, zorder=3, lw=0,
                    label=f'{lab} (MAE {mae:.2f})')
@@ -391,7 +391,7 @@ def fig5(R, panel_letter):
     ax.set_yticks(range(len(names))); ax.set_yticklabels([l for _, l in names]); ax.invert_yaxis()
     ax.set_xlabel('Δ final cooperation vs encouragement')
     ax.scatter([], [], color=C_M2, s=10, label='M2 (95% CI)'); ax.scatter([], [], color=C_M1, s=7, label='M1 (95% CI)')
-    ax.scatter([], [], color=C_MCKEE, marker='x', s=10, label='Published bot model')
+    ax.scatter([], [], color=C_MCKEE, marker='x', s=10, label='Bot model')
     ax.legend(loc='upper left', fontsize=5.5, borderaxespad=0.1)
     ax.set_title('Candidate planners vs encouragement', loc='left', x=-0.16)
     panel_letter(ax, 'b', dx=-0.62)
